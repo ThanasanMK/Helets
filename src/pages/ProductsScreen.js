@@ -44,25 +44,24 @@ export default function ProductsScreen({ navigation }) {
 const styles = StyleSheet.create({
   container: {
     flex: 1, 
-    backgroundColor: '#121212', // พื้นหลังดำเข้ม
-    paddingHorizontal: 15,
+    backgroundColor: '#121212', 
   },
   title: {
     fontSize: 30,
     fontWeight: '800',
-    color: '#f5f5f5', // ตัวอักษรขาว
+    color: '#f5f5f5', 
     marginVertical: 20,
   },
   addButton: {
     position: 'absolute',
     bottom: 20,
     right: 20,
-    backgroundColor: '#1f1f1f', // ปุ่มดำเข้ม
+    backgroundColor: '#1f1f1f', 
     paddingVertical: 16,
     paddingHorizontal: 24,
     borderRadius: 50,
     borderWidth: 1,
-    borderColor: '#ff3d00', // ขอบแดงแมนๆ
+    borderColor: '#ff3d00', 
     alignItems: 'center',
     justifyContent: 'center',
     shadowColor: '#ff3d00',
